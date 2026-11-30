@@ -1,8 +1,8 @@
 
-/* =========================
+/* =================================
    REIN — ART PORTFOLIO
-   DARK MINIMALIST DESIGN
-========================= */
+   DARK MINIMALIST
+================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
 
@@ -67,8 +67,8 @@ nav a:hover {
 /* HERO SECTION */
 
 .hero {
-    min-height: 75vh;
-    padding: 130px 7% 100px;
+    min-height: 65vh;
+    padding: 110px 7% 80px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -80,21 +80,23 @@ nav a:hover {
     letter-spacing: 4px;
 }
 
-.hero h1 {
-    font-size: clamp(65px, 12vw, 150px);
-    line-height: 0.95;
-    letter-spacing: -7px;
-    margin: 35px 0;
+.hero-text {
+    max-width: 650px;
 }
 
-.hero h1 span {
-    color: #777;
+.hero h1 {
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1;
+    letter-spacing: -4px;
+    margin: 25px 0;
+    font-weight: 600;
 }
 
 .hero-description {
     max-width: 430px;
     color: var(--muted);
     font-size: 15px;
+    line-height: 1.9;
 }
 
 /* WORK SECTION */
@@ -183,6 +185,11 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
+.contact p {
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
 .contact a {
     color: white;
     text-decoration: none;
@@ -215,8 +222,8 @@ footer {
     }
 
     .hero {
-        min-height: 65vh;
-        padding-top: 80px;
+        min-height: 55vh;
+        padding: 80px 7%;
     }
 
     .hero h1 {
@@ -231,5 +238,10 @@ footer {
         align-items: flex-start;
         flex-direction: column;
         gap: 10px;
+    }
+
+    .about,
+    .contact {
+        padding: 70px 7%;
     }
 }
