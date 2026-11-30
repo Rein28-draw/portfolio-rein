@@ -4,9 +4,6 @@
    DARK MINIMALIST DESIGN
 ============================== */
 
-
-/* COLORS */
-
 :root {
     --background: #101010;
     --surface: #181818;
@@ -86,7 +83,7 @@ img {
 }
 
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
     min-height: 650px;
@@ -296,7 +293,7 @@ img {
 }
 
 
-/* CONTACT SECTION */
+/* CONTACT */
 
 .contact {
     border-top: 1px solid var(--border);
