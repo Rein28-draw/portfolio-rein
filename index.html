@@ -6,79 +6,258 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>REIN | Art Portfolio</title>
+    <title>REIN — Art Portfolio</title>
+
+    <meta name="description" content="The art portfolio of Rein, a digital artist and illustrator.">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- NAVIGATION -->
-    <header>
-        <div class="logo">REIN.</div>
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">REIN<span>.</span></a>
 
         <nav>
-            <a href="#work">WORK</a>
-            <a href="#about">ABOUT</a>
-            <a href="#contact">CONTACT</a>
+            <a href="#home">Home</a>
+            <a href="#works">Works</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </nav>
+
     </header>
 
 
     <!-- HERO SECTION -->
-    <section class="hero">
 
-        <p class="hero-label">
-            DIGITAL ARTIST / CHARACTER DESIGNER
-        </p>
+    <section class="hero" id="home">
 
-        <h1>
-            Hello,<br>
-            I'm Rein.
-        </h1>
+        <div class="hero-content">
 
-        <p class="hero-description">
-            I'm an artist exploring stories,
-            characters and imagination through art.
-            Welcome to my creative world.
-        </p>
+            <p class="eyebrow">ARTIST / DIGITAL ILLUSTRATOR</p>
+
+            <h1>
+                Creating worlds<br>
+                through <span>art.</span>
+            </h1>
+
+            <p class="hero-description">
+                Exploring stories, characters, and emotions
+                through illustration and visual storytelling.
+            </p>
+
+            <a href="#works" class="hero-button">
+                Explore my works <span>↗</span>
+            </a>
+
+        </div>
+
+        <div class="hero-number">
+            <span>01</span> / 04
+        </div>
 
     </section>
 
 
-    <!-- ARTWORK GALLERY -->
-    <section class="section" id="work">
+    <!-- WORKS SECTION -->
+
+    <section class="works section" id="works">
 
         <div class="section-heading">
-            <h2>Selected Works.</h2>
-            <p>A collection of my creative projects — 2024–2026</p>
+
+            <div>
+                <p class="eyebrow">SELECTED CREATIONS</p>
+                <h2>My Works<span>.</span></h2>
+            </div>
+
+            <p class="section-note">
+                A collection of illustrations<br>
+                and visual experiments.
+            </p>
+
         </div>
+
+
+        <!-- ARTWORK GALLERY -->
 
         <div class="gallery">
 
-            <div class="artwork">
-                <img src="images/artwork1.jpg" alt="Digital Illustration">
-                <h3>Artwork Title 01</h3>
-                <p>Digital Illustration</p>
-            </div>
+            <!-- ARTWORK 1 -->
 
-            <div class="artwork">
-                <img src="images/artwork2.jpg" alt="Character Design">
-                <h3>Artwork Title 02</h3>
-                <p>Character Design</p>
-            </div>
+            <a href="#artwork-1" class="artwork-card">
 
-            <div class="artwork">
-                <img src="images/artwork3.jpg" alt="Concept Art">
-                <h3>Artwork Title 03</h3>
-                <p>Concept Art</p>
-            </div>
+                <div class="artwork-image">
+                    <img src="images/artwork1.jpg" alt="Artwork 1">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
 
-            <div class="artwork">
-                <img src="images/artwork4.jpg" alt="Digital Painting">
-                <h3>Artwork Title 04</h3>
-                <p>Digital Painting</p>
-            </div>
+                <div class="artwork-info">
+                    <h3>Artwork One</h3>
+                    <p>Digital Illustration</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 2 -->
+
+            <a href="#artwork-2" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork2.jpg" alt="Artwork 2">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Two</h3>
+                    <p>Character Design</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 3 -->
+
+            <a href="#artwork-3" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork3.jpg" alt="Artwork 3">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Three</h3>
+                    <p>Digital Painting</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 4 -->
+
+            <a href="#artwork-4" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork4.jpg" alt="Artwork 4">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Four</h3>
+                    <p>Illustration</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 5 -->
+
+            <a href="#artwork-5" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork5.jpg" alt="Artwork 5">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Five</h3>
+                    <p>Character Design</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 6 -->
+
+            <a href="#artwork-6" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork6.jpg" alt="Artwork 6">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Six</h3>
+                    <p>Digital Illustration</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 7 -->
+
+            <a href="#artwork-7" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork7.jpg" alt="Artwork 7">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Seven</h3>
+                    <p>Digital Painting</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 8 -->
+
+            <a href="#artwork-8" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork8.jpg" alt="Artwork 8">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Eight</h3>
+                    <p>Illustration</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 9 -->
+
+            <a href="#artwork-9" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork9.jpg" alt="Artwork 9">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Nine</h3>
+                    <p>Digital Illustration</p>
+                </div>
+
+            </a>
+
+
+            <!-- ARTWORK 10 -->
+
+            <a href="#artwork-10" class="artwork-card">
+
+                <div class="artwork-image">
+                    <img src="images/artwork10.jpg" alt="Artwork 10">
+                    <span class="view-label">VIEW ↗</span>
+                </div>
+
+                <div class="artwork-info">
+                    <h3>Artwork Ten</h3>
+                    <p>Character Design</p>
+                </div>
+
+            </a>
 
         </div>
 
@@ -86,44 +265,142 @@
 
 
     <!-- ABOUT SECTION -->
-    <section class="about" id="about">
 
-        <h2>About Me.</h2>
+    <section class="about section" id="about">
 
-        <p>
-            Hi, I'm Rein, a digital artist and aspiring
-            character designer. I love creating characters,
-            exploring visual storytelling and bringing
-            imaginary worlds to life through illustration.
-        </p>
+        <div class="about-image">
+
+            <img src="images/profile.jpg" alt="Portrait of Rein">
+
+        </div>
+
+
+        <div class="about-content">
+
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+            <h2>Hello, I'm <span>Rein.</span></h2>
+
+            <p>
+                I'm a digital artist and illustrator interested in
+                character design, storytelling, and creating visual worlds.
+            </p>
+
+            <p>
+                Through my work, I explore ideas, emotions, and imagination.
+                I enjoy experimenting with colors, shapes, and compositions
+                to bring different stories to life.
+            </p>
+
+            <p class="about-signature">— Rein</p>
+
+        </div>
 
     </section>
 
 
     <!-- CONTACT SECTION -->
-    <section class="contact" id="contact">
 
-        <h2>Let's Connect.</h2>
+    <section class="contact section" id="contact">
 
-        <p>
-            Instagram:
-            <a href="https://www.instagram.com/urdreamy_redjacket/"
-               target="_blank">
-                @urdreamy_redjacket
+        <p class="eyebrow">LET'S CONNECT</p>
+
+        <h2>
+            Have a project<br>
+            in <span>mind?</span>
+        </h2>
+
+        <p class="contact-description">
+            Feel free to reach out for collaborations,
+            commissions, or just to say hello.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:your-email@example.com">
+                Email Me ↗
             </a>
-        </p>
 
-        <p>
-            Email: Your email address
-        </p>
+            <a href="https://www.instagram.com/reinsartworks/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Instagram ↗
+            </a>
+
+        </div>
 
     </section>
 
 
     <!-- FOOTER -->
+
     <footer>
-        © 2026 REIN. All Rights Reserved.
+
+        <a href="#home" class="footer-logo">
+            REIN<span>.</span>
+        </a>
+
+        <p>© 2026 REIN. All rights reserved.</p>
+
+        <a href="#home" class="back-top">
+            BACK TO TOP ↑
+        </a>
+
     </footer>
+
+
+    <!-- ARTWORK LIGHTBOXES -->
+
+    <div class="lightbox" id="artwork-1">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork1.jpg" alt="Artwork 1">
+    </div>
+
+    <div class="lightbox" id="artwork-2">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork2.jpg" alt="Artwork 2">
+    </div>
+
+    <div class="lightbox" id="artwork-3">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork3.jpg" alt="Artwork 3">
+    </div>
+
+    <div class="lightbox" id="artwork-4">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork4.jpg" alt="Artwork 4">
+    </div>
+
+    <div class="lightbox" id="artwork-5">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork5.jpg" alt="Artwork 5">
+    </div>
+
+    <div class="lightbox" id="artwork-6">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork6.jpg" alt="Artwork 6">
+    </div>
+
+    <div class="lightbox" id="artwork-7">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork7.jpg" alt="Artwork 7">
+    </div>
+
+    <div class="lightbox" id="artwork-8">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork8.jpg" alt="Artwork 8">
+    </div>
+
+    <div class="lightbox" id="artwork-9">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork9.jpg" alt="Artwork 9">
+    </div>
+
+    <div class="lightbox" id="artwork-10">
+        <a href="#works" class="close-lightbox">×</a>
+        <img src="images/artwork10.jpg" alt="Artwork 10">
+    </div>
+
 
 </body>
 </html>
