@@ -1,9 +1,8 @@
 
 /* =========================================
    REIN — ART PORTFOLIO
-   WHITE BACKGROUND / BLACK GRAFFITI STYLE
+   WHITE BACKGROUND / BLACK GRAFFITI
 ========================================= */
-
 
 /* COLORS */
 
@@ -13,9 +12,8 @@
     --text: #080808;
     --muted: #777777;
     --accent: #000000;
-    --border: #dedede;
+    --border: #dddddd;
 }
-
 
 /* RESET */
 
@@ -46,20 +44,18 @@ img {
     width: 100%;
 }
 
+/* GRAFFITI TYPOGRAPHY */
 
-/* TYPOGRAPHY */
-
+.logo,
+.footer-logo,
 .hero h1,
 .section-heading h2,
 .about-content h2,
 .contact h2,
-.logo,
-.footer-logo,
 .artwork-info h3 {
     font-family: 'Permanent Marker', cursive;
     font-weight: 400;
 }
-
 
 /* NAVIGATION */
 
@@ -69,8 +65,8 @@ img {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 2px solid #000000;
-    background: #ffffff !important;
+    border-bottom: 2px solid #000;
+    background: #fff !important;
 }
 
 .logo,
@@ -81,7 +77,6 @@ img {
 
 .logo span {
     font-family: 'DM Sans', sans-serif;
-    font-size: 30px;
 }
 
 .navbar nav {
@@ -90,7 +85,7 @@ img {
 }
 
 .navbar nav a {
-    color: #000000;
+    color: #000;
     font-size: 13px;
     font-weight: 800;
     text-transform: uppercase;
@@ -103,8 +98,7 @@ img {
     text-underline-offset: 5px;
 }
 
-
-/* HERO SECTION */
+/* HERO */
 
 .hero {
     min-height: 680px;
@@ -114,11 +108,11 @@ img {
     justify-content: center;
     position: relative;
     overflow: hidden;
-    background: #ffffff !important;
+    background: #fff !important;
 }
 
 .eyebrow {
-    color: #000000;
+    color: #000;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 4px;
@@ -130,20 +124,20 @@ img {
     font-size: clamp(65px, 10vw, 125px);
     line-height: 1.05;
     letter-spacing: -3px;
-    color: #000000;
+    color: #000;
     transform: rotate(-2deg);
     transform-origin: left center;
 }
 
 .hero h1 span {
-    color: #ffffff;
-    -webkit-text-stroke: 2px #000000;
-    text-shadow: 4px 4px 0 #000000;
+    color: #fff;
+    -webkit-text-stroke: 2px #000;
+    text-shadow: 4px 4px 0 #000;
 }
 
 .hero-description {
     max-width: 420px;
-    color: #777777;
+    color: #777;
     font-size: 15px;
     margin-top: 35px;
 }
@@ -155,17 +149,17 @@ img {
     width: fit-content;
     margin-top: 35px;
     padding: 15px 24px;
-    background: #000000;
-    color: #ffffff;
-    border: 2px solid #000000;
+    background: #000;
+    color: #fff;
+    border: 2px solid #000;
     font-size: 12px;
     font-weight: 800;
     transition: 0.3s;
 }
 
 .hero-button:hover {
-    background: #ffffff;
-    color: #000000;
+    background: #fff;
+    color: #000;
     transform: rotate(-3deg);
 }
 
@@ -180,7 +174,7 @@ img {
     font-family: 'Permanent Marker', cursive;
     font-size: 23px;
     transform: rotate(12deg);
-    border: 2px solid #000000;
+    border: 2px solid #000;
     padding: 8px 15px;
 }
 
@@ -188,19 +182,18 @@ img {
     position: absolute;
     bottom: 45px;
     right: 8%;
-    color: #777777;
+    color: #777;
     font-size: 12px;
     font-weight: 700;
 }
 
 .hero-number span {
-    color: #000000;
-    font-size: 18px;
+    color: #000;
 }
 
 .hero-star {
     position: absolute;
-    color: #000000;
+    color: #000;
     font-size: 45px;
     font-family: 'Permanent Marker', cursive;
 }
@@ -217,7 +210,6 @@ img {
     font-size: 30px;
     transform: rotate(-15deg);
 }
-
 
 /* GENERAL SECTIONS */
 
@@ -238,21 +230,20 @@ img {
 }
 
 .section-heading h2 span {
-    color: #000000;
+    color: #000;
 }
 
 .section-note {
-    color: #777777;
+    color: #777;
     font-size: 13px;
     text-align: right;
 }
 
-
 /* ARTWORK GALLERY */
 
 .works {
-    border-top: 2px solid #000000;
-    background: #ffffff !important;
+    border-top: 2px solid #000;
+    background: #fff !important;
 }
 
 .gallery {
@@ -271,7 +262,7 @@ img {
     overflow: hidden;
     background: #f4f4f4;
     aspect-ratio: 4 / 5;
-    border: 1px solid #eeeeee;
+    border: 1px solid #eee;
 }
 
 .artwork-image img {
@@ -290,8 +281,8 @@ img {
     bottom: 15px;
     right: 15px;
     padding: 9px 15px;
-    background: #000000;
-    color: #ffffff;
+    background: #000;
+    color: #fff;
     font-size: 10px;
     font-weight: 800;
     opacity: 0;
@@ -309,26 +300,25 @@ img {
 }
 
 .artwork-info h3 {
-    color: #000000;
+    color: #000;
     font-size: 16px;
 }
 
 .artwork-info p {
-    color: #777777;
+    color: #777;
     font-size: 12px;
     margin-top: 3px;
 }
 
-
-/* ABOUT SECTION */
+/* ABOUT / PROFILE */
 
 .about {
     display: grid;
     grid-template-columns: 0.85fr 1.15fr;
     gap: 100px;
     align-items: center;
-    border-top: 2px solid #000000;
-    background: #ffffff !important;
+    border-top: 2px solid #000;
+    background: #fff !important;
 }
 
 .about-image {
@@ -337,7 +327,7 @@ img {
     aspect-ratio: 4 / 5;
     overflow: hidden;
     background: #f4f4f4;
-    border: 2px solid #000000;
+    border: 2px solid #000;
 }
 
 .about-image img {
@@ -347,20 +337,20 @@ img {
 }
 
 .about-content h2 {
-    color: #000000;
+    color: #000;
     font-size: clamp(40px, 5vw, 65px);
     line-height: 1.2;
     margin-bottom: 25px;
 }
 
 .about-content h2 span {
-    color: #ffffff;
-    -webkit-text-stroke: 2px #000000;
-    text-shadow: 3px 3px 0 #000000;
+    color: #fff;
+    -webkit-text-stroke: 2px #000;
+    text-shadow: 3px 3px 0 #000;
 }
 
 .about-content > p:not(.eyebrow):not(.about-signature) {
-    color: #777777;
+    color: #777;
     font-size: 14px;
     max-width: 500px;
     margin-bottom: 18px;
@@ -368,37 +358,36 @@ img {
 
 .about-signature {
     font-family: 'Permanent Marker', cursive;
-    color: #000000;
+    color: #000;
     font-size: 23px;
     margin-top: 28px;
 }
 
-
-/* CONTACT SECTION */
+/* CONTACT */
 
 .contact {
-    border-top: 2px solid #000000;
+    border-top: 2px solid #000;
     text-align: center;
     padding-top: 130px;
     padding-bottom: 130px;
-    background: #ffffff !important;
+    background: #fff !important;
 }
 
 .contact h2 {
-    color: #000000;
+    color: #000;
     font-size: clamp(55px, 8vw, 100px);
     line-height: 1.1;
     letter-spacing: -2px;
 }
 
 .contact h2 span {
-    color: #ffffff;
-    -webkit-text-stroke: 2px #000000;
-    text-shadow: 4px 4px 0 #000000;
+    color: #fff;
+    -webkit-text-stroke: 2px #000;
+    text-shadow: 4px 4px 0 #000;
 }
 
 .contact-description {
-    color: #777777;
+    color: #777;
     font-size: 14px;
     margin: 25px auto 35px;
     max-width: 420px;
@@ -411,50 +400,48 @@ img {
 }
 
 .contact-links a {
-    border: 2px solid #000000;
+    border: 2px solid #000;
     padding: 13px 25px;
-    color: #000000;
+    color: #000;
     font-size: 12px;
     font-weight: 800;
     transition: 0.3s;
 }
 
 .contact-links a:hover {
-    background: #000000;
-    color: #ffffff;
+    background: #000;
+    color: #fff;
     transform: rotate(-3deg);
 }
-
 
 /* FOOTER */
 
 footer {
-    border-top: 2px solid #000000;
+    border-top: 2px solid #000;
     min-height: 90px;
     padding: 25px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #ffffff !important;
+    background: #fff !important;
 }
 
 footer p,
 .back-top {
-    color: #777777;
+    color: #777;
     font-size: 11px;
     font-weight: 700;
 }
 
 .back-top:hover {
-    color: #000000;
+    color: #000;
     text-decoration: underline;
 }
 
 .footer-logo {
     font-size: 25px;
-    color: #000000;
+    color: #000;
 }
-
 
 /* LIGHTBOX */
 
@@ -485,15 +472,14 @@ footer p,
     position: absolute;
     top: 25px;
     right: 40px;
-    color: #ffffff;
+    color: #fff;
     font-size: 45px;
     font-weight: 300;
 }
 
 .close-lightbox:hover {
-    color: #cccccc;
+    color: #ccc;
 }
-
 
 /* TABLET */
 
@@ -510,9 +496,7 @@ footer p,
     .hero-decoration {
         font-size: 16px;
     }
-
 }
-
 
 /* MOBILE */
 
@@ -629,5 +613,4 @@ footer p,
         top: 10px;
         right: 20px;
     }
-
 }
