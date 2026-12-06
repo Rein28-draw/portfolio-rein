@@ -1,16 +1,19 @@
 
-/* ==============================
+/* =================================
    REIN — ART PORTFOLIO
-   DARK MINIMALIST DESIGN
-============================== */
+   WHITE & BLACK GRAFFITI STYLE
+================================= */
+
+
+/* COLORS */
 
 :root {
-    --background: #101010;
-    --surface: #181818;
-    --text: #f5f5f5;
-    --muted: #999999;
-    --accent: #d5ff55;
-    --border: #292929;
+    --background: #ffffff;
+    --surface: #f5f5f5;
+    --text: #080808;
+    --muted: #777777;
+    --accent: #000000;
+    --border: #dedede;
 }
 
 
@@ -44,27 +47,41 @@ img {
 }
 
 
+/* GRAFFITI TYPOGRAPHY */
+
+.hero h1,
+.section-heading h2,
+.about-content h2,
+.contact h2,
+.logo,
+.footer-logo,
+.artwork-info h3 {
+    font-family: 'Permanent Marker', cursive;
+    font-weight: 400;
+}
+
+
 /* NAVIGATION */
 
 .navbar {
-    height: 85px;
+    min-height: 85px;
     padding: 0 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 2px solid var(--text);
+    background: white;
 }
 
 .logo,
 .footer-logo {
-    font-size: 27px;
-    font-weight: 700;
-    letter-spacing: -2px;
+    font-size: 30px;
+    letter-spacing: -1px;
 }
 
-.logo span,
-.footer-logo span {
-    color: var(--accent);
+.logo span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 30px;
 }
 
 .navbar nav {
@@ -73,54 +90,65 @@ img {
 }
 
 .navbar nav a {
-    color: var(--muted);
+    color: var(--text);
     font-size: 13px;
-    transition: color 0.3s;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.3s;
 }
 
 .navbar nav a:hover {
-    color: var(--accent);
+    transform: rotate(-5deg);
+    text-decoration: underline;
+    text-underline-offset: 5px;
 }
 
 
-/* HERO */
+/* HERO SECTION */
 
 .hero {
-    min-height: 650px;
-    padding: 130px 8%;
+    min-height: 680px;
+    padding: 120px 8%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     position: relative;
+    overflow: hidden;
+    background: white;
 }
 
 .eyebrow {
-    color: var(--accent);
+    color: var(--text);
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 3px;
+    font-weight: 800;
+    letter-spacing: 4px;
     margin-bottom: 22px;
+    text-transform: uppercase;
 }
 
 .hero h1 {
-    font-size: clamp(55px, 8vw, 105px);
-    line-height: 1.04;
-    letter-spacing: -6px;
-    font-weight: 600;
+    font-size: clamp(65px, 10vw, 125px);
+    line-height: 0.98;
+    letter-spacing: -3px;
+    color: black;
+    transform: rotate(-2deg);
+    transform-origin: left center;
 }
 
 .hero h1 span,
-.about h2 span,
+.about-content h2 span,
 .contact h2 span,
 .section-heading h2 span {
-    color: var(--accent);
+    color: white;
+    -webkit-text-stroke: 2px black;
+    text-shadow: 3px 3px 0 black;
 }
 
 .hero-description {
     max-width: 420px;
     color: var(--muted);
     font-size: 15px;
-    margin-top: 28px;
+    margin-top: 35px;
 }
 
 .hero-button {
@@ -128,17 +156,24 @@ img {
     align-items: center;
     gap: 35px;
     width: fit-content;
-    margin-top: 38px;
-    padding: 14px 22px;
-    border: 1px solid var(--accent);
-    color: var(--accent);
-    font-size: 13px;
+    margin-top: 35px;
+    padding: 15px 24px;
+    background: black;
+    color: white;
+    border: 2px solid black;
+    font-size: 12px;
+    font-weight: 800;
     transition: 0.3s;
 }
 
 .hero-button:hover {
-    background: var(--accent);
-    color: #101010;
+    background: white;
+    color: black;
+    transform: rotate(-3deg);
+}
+
+.hero-button span {
+    font-size: 18px;
 }
 
 .hero-number {
@@ -147,10 +182,23 @@ img {
     right: 8%;
     color: var(--muted);
     font-size: 12px;
+    font-weight: 700;
 }
 
 .hero-number span {
-    color: var(--accent);
+    color: black;
+    font-size: 18px;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 8%;
+    top: 25%;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 23px;
+    transform: rotate(12deg);
+    border: 2px solid black;
+    padding: 8px 15px;
 }
 
 
@@ -164,12 +212,18 @@ img {
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    margin-bottom: 45px;
+    margin-bottom: 50px;
 }
 
 .section-heading h2 {
-    font-size: 50px;
-    letter-spacing: -3px;
+    font-size: 55px;
+    letter-spacing: -2px;
+}
+
+.section-heading h2 span {
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+    color: black;
 }
 
 .section-note {
@@ -182,13 +236,13 @@ img {
 /* ARTWORK GALLERY */
 
 .works {
-    border-top: 1px solid var(--border);
+    border-top: 2px solid black;
 }
 
 .gallery {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 40px 20px;
+    gap: 45px 22px;
 }
 
 .artwork-card {
@@ -201,6 +255,7 @@ img {
     overflow: hidden;
     background: var(--surface);
     aspect-ratio: 4 / 5;
+    border: 1px solid #eeeeee;
 }
 
 .artwork-image img {
@@ -211,18 +266,18 @@ img {
 }
 
 .artwork-card:hover .artwork-image img {
-    transform: scale(1.04);
+    transform: scale(1.06) rotate(1deg);
 }
 
 .view-label {
     position: absolute;
     bottom: 15px;
     right: 15px;
-    padding: 8px 13px;
-    background: var(--accent);
-    color: #101010;
+    padding: 9px 15px;
+    background: black;
+    color: white;
     font-size: 10px;
-    font-weight: 700;
+    font-weight: 800;
     opacity: 0;
     transform: translateY(8px);
     transition: 0.3s;
@@ -238,8 +293,7 @@ img {
 }
 
 .artwork-info h3 {
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 16px;
 }
 
 .artwork-info p {
@@ -256,7 +310,7 @@ img {
     grid-template-columns: 0.85fr 1.15fr;
     gap: 100px;
     align-items: center;
-    border-top: 1px solid var(--border);
+    border-top: 2px solid black;
 }
 
 .about-image {
@@ -265,6 +319,7 @@ img {
     aspect-ratio: 4 / 5;
     overflow: hidden;
     background: var(--surface);
+    border: 2px solid black;
 }
 
 .about-image img {
@@ -275,7 +330,7 @@ img {
 
 .about-content h2 {
     font-size: clamp(40px, 5vw, 65px);
-    letter-spacing: -3px;
+    line-height: 1.2;
     margin-bottom: 25px;
 }
 
@@ -287,25 +342,26 @@ img {
 }
 
 .about-signature {
-    color: var(--accent);
-    font-size: 18px;
+    font-family: 'Permanent Marker', cursive;
+    color: black;
+    font-size: 23px;
     margin-top: 28px;
 }
 
 
-/* CONTACT */
+/* CONTACT SECTION */
 
 .contact {
-    border-top: 1px solid var(--border);
+    border-top: 2px solid black;
     text-align: center;
     padding-top: 130px;
     padding-bottom: 130px;
 }
 
 .contact h2 {
-    font-size: clamp(50px, 7vw, 85px);
-    line-height: 1.05;
-    letter-spacing: -5px;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.1;
+    letter-spacing: -2px;
 }
 
 .contact-description {
@@ -322,38 +378,46 @@ img {
 }
 
 .contact-links a {
-    border: 1px solid var(--border);
+    border: 2px solid black;
     padding: 13px 25px;
-    font-size: 13px;
+    font-size: 12px;
+    font-weight: 800;
     transition: 0.3s;
 }
 
 .contact-links a:hover {
-    background: var(--accent);
-    color: #101010;
-    border-color: var(--accent);
+    background: black;
+    color: white;
+    transform: rotate(-3deg);
 }
 
 
 /* FOOTER */
 
 footer {
-    border-top: 1px solid var(--border);
+    border-top: 2px solid black;
     min-height: 90px;
     padding: 25px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    background: white;
 }
 
 footer p,
 .back-top {
     color: var(--muted);
     font-size: 11px;
+    font-weight: 700;
 }
 
 .back-top:hover {
-    color: var(--accent);
+    color: black;
+    text-decoration: underline;
+}
+
+.footer-logo {
+    font-size: 25px;
 }
 
 
@@ -387,12 +451,12 @@ footer p,
     top: 25px;
     right: 40px;
     color: white;
-    font-size: 40px;
+    font-size: 45px;
     font-weight: 300;
 }
 
 .close-lightbox:hover {
-    color: var(--accent);
+    color: #cccccc;
 }
 
 
@@ -406,6 +470,10 @@ footer p,
 
     .about {
         gap: 50px;
+    }
+
+    .hero-decoration {
+        font-size: 16px;
     }
 
 }
@@ -427,17 +495,26 @@ footer p,
     }
 
     .navbar nav a {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .hero {
-        min-height: 550px;
+        min-height: 570px;
         padding: 100px 7%;
     }
 
     .hero h1 {
-        font-size: 60px;
-        letter-spacing: -4px;
+        font-size: 65px;
+        letter-spacing: -2px;
+    }
+
+    .hero-decoration {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: fit-content;
+        margin-top: 45px;
+        font-size: 15px;
     }
 
     .section {
@@ -451,7 +528,7 @@ footer p,
     }
 
     .section-heading h2 {
-        font-size: 42px;
+        font-size: 43px;
     }
 
     .section-note {
@@ -478,12 +555,12 @@ footer p,
     }
 
     .about-content h2 {
-        font-size: 45px;
+        font-size: 43px;
     }
 
     .contact h2 {
         font-size: 55px;
-        letter-spacing: -3px;
+        letter-spacing: -1px;
     }
 
     .contact-links {
@@ -507,6 +584,11 @@ footer p,
 
     .lightbox img {
         max-width: 100%;
+    }
+
+    .close-lightbox {
+        top: 10px;
+        right: 20px;
     }
 
 }
