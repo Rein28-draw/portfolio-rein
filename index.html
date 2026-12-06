@@ -8,9 +8,7 @@
 
     <title>REIN — Art Portfolio</title>
 
-    <meta name="description" content="The art portfolio of Rein, digital artist and illustrator.">
-
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
 
     <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,12 +16,36 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- FORCE WHITE BACKGROUND AND BLACK TEXT -->
+    <style>
+        html, body {
+            background: white !important;
+            color: black !important;
+        }
+
+        .navbar,
+        .hero,
+        .works,
+        .about,
+        .contact,
+        footer {
+            background: white !important;
+            color: black !important;
+        }
+
+        .hero h1,
+        .section-heading h2,
+        .about-content h2,
+        .contact h2 {
+            color: black !important;
+        }
+    </style>
+
 </head>
 
 <body>
 
     <!-- NAVIGATION -->
-
     <header class="navbar">
 
         <a href="#home" class="logo">REIN<span>✳</span></a>
@@ -39,7 +61,6 @@
 
 
     <!-- HERO SECTION -->
-
     <section class="hero" id="home">
 
         <div class="hero-content">
@@ -63,29 +84,26 @@
 
         </div>
 
-        <div class="hero-decoration">
-            ART IS FREEDOM!
-        </div>
+        <div class="hero-decoration">ART IS FREEDOM!</div>
+
+        <div class="hero-star star-one">✳</div>
+        <div class="hero-star star-two">✦</div>
 
         <div class="hero-number">
             <span>01</span> / 04
         </div>
 
-        <div class="hero-star star-one">✳</div>
-        <div class="hero-star star-two">✦</div>
-
     </section>
 
 
-    <!-- WORKS SECTION -->
-
+    <!-- ARTWORK GALLERY -->
     <section class="works section" id="works">
 
         <div class="section-heading">
 
             <div>
                 <p class="eyebrow">MY CREATIVE WORLD</p>
-                <h2>MY WORKS<span>✳</span></h2>
+                <h2>MY WORKS <span>✳</span></h2>
             </div>
 
             <p class="section-note">
@@ -95,8 +113,6 @@
 
         </div>
 
-
-        <!-- ARTWORK GALLERY -->
 
         <div class="gallery">
 
@@ -215,12 +231,11 @@
     </section>
 
 
-    <!-- ABOUT SECTION -->
-
+    <!-- ABOUT / PROFILE -->
     <section class="about section" id="about">
 
         <div class="about-image">
-            <img src="Profile.jpg" alt="Portrait of Rein">
+            <img src="Profile.jpg" alt="Rein Profile Photo">
         </div>
 
         <div class="about-content">
@@ -247,8 +262,7 @@
     </section>
 
 
-    <!-- CONTACT SECTION -->
-
+    <!-- CONTACT -->
     <section class="contact section" id="contact">
 
         <p class="eyebrow">LET'S CONNECT</p>
@@ -281,21 +295,18 @@
 
 
     <!-- FOOTER -->
-
     <footer>
 
         <a href="#home" class="footer-logo">REIN✳</a>
 
         <p>© 2026 REIN. ALL RIGHTS RESERVED.</p>
 
-        <a href="#home" class="back-top">
-            BACK TO TOP ↑
-        </a>
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
 
     </footer>
 
 
-    <!-- LIGHTBOX -->
+    <!-- LIGHTBOX IMAGES -->
 
     <div class="lightbox" id="artwork-1">
         <a href="#works" class="close-lightbox">×</a>
