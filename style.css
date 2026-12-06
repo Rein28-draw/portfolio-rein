@@ -1,8 +1,11 @@
 
-/* ==============================
-   REIN — ART PORTFOLIO
-   WHITE & BLACK GRAFFITI DESIGN
-============================== */
+/* =========================================
+   REIN ART PORTFOLIO
+   WHITE BACKGROUND + BLACK GRAFFITI STYLE
+========================================= */
+
+
+/* 1. ROOT SETTINGS */
 
 :root {
     --background: #ffffff;
@@ -17,7 +20,7 @@
 }
 
 
-/* GENERAL */
+/* 2. RESET */
 
 * {
     margin: 0;
@@ -27,13 +30,19 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 0;
+    background: #ffffff;
 }
 
 body {
-    background: white !important;
-    color: black !important;
-    font-family: var(--body-font);
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
     overflow-x: hidden;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: var(--body-font);
 }
 
 a {
@@ -47,26 +56,33 @@ img {
 }
 
 
-/* NAVIGATION */
+/* 3. NAVIGATION */
 
 .navbar {
     width: 100%;
     min-height: 85px;
     padding: 20px 7%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: white !important;
-    color: black !important;
-    border-bottom: 1px solid var(--border);
+
     position: relative;
+    top: auto;
+    left: auto;
     z-index: 100;
+
+    background: #ffffff !important;
+    color: #000000 !important;
+
+    border-bottom: 1px solid var(--border);
 }
 
 .logo {
     font-family: var(--graffiti);
     font-size: 30px;
     letter-spacing: -2px;
+    color: #000000;
 }
 
 .logo span {
@@ -75,6 +91,7 @@ img {
 
 .navbar nav {
     display: flex;
+    align-items: center;
     gap: 35px;
 }
 
@@ -83,7 +100,7 @@ img {
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
-    transition: 0.3s;
+    transition: opacity 0.3s ease;
 }
 
 .navbar nav a:hover {
@@ -91,24 +108,31 @@ img {
 }
 
 
-/* HERO / COVER BANNER */
+/* 4. HERO / COVER BANNER */
 
 .hero {
-    min-height: 650px;
     width: 100%;
-    position: relative;
+    min-height: 650px;
+    padding: 100px 10%;
+
     display: flex;
     align-items: center;
+
+    position: relative;
+    isolation: isolate;
+
     overflow: hidden;
-    background: white !important;
-    color: black !important;
-    padding: 100px 10%;
+
+    background: #ffffff !important;
+    color: #000000 !important;
 }
 
 .hero-image {
     position: absolute;
     inset: 0;
-    z-index: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
 }
 
 .hero-image img {
@@ -121,13 +145,14 @@ img {
 .hero-overlay {
     position: absolute;
     inset: 0;
+    z-index: -1;
+
     background: linear-gradient(
         90deg,
         rgba(255, 255, 255, 0.97) 0%,
         rgba(255, 255, 255, 0.88) 42%,
         rgba(255, 255, 255, 0.35) 100%
     );
-    z-index: 1;
 }
 
 .hero-content {
@@ -148,39 +173,44 @@ img {
 .hero h1 {
     font-family: var(--graffiti);
     font-size: clamp(55px, 8vw, 105px);
-    line-height: 0.98;
+    line-height: 1.05;
     letter-spacing: -4px;
-    color: black !important;
+    color: #000000 !important;
     margin-bottom: 25px;
 }
 
 .hero-description {
+    max-width: 400px;
+    margin-bottom: 30px;
+
     font-size: 15px;
     line-height: 1.8;
-    max-width: 400px;
     color: #333333;
-    margin-bottom: 30px;
 }
 
 .hero-button,
 .about-button,
 .contact-button {
     display: inline-block;
-    background: black;
-    color: white;
+
     padding: 16px 28px;
+
+    background: #000000;
+    color: #ffffff;
+
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 1px;
-    transition: 0.3s;
+
+    transition: all 0.3s ease;
 }
 
 .hero-button:hover,
 .about-button:hover,
 .contact-button:hover {
-    background: white;
-    color: black;
-    outline: 1px solid black;
+    background: #ffffff;
+    color: #000000;
+    outline: 1px solid #000000;
 }
 
 .hero-side-text {
@@ -188,32 +218,48 @@ img {
     right: 25px;
     bottom: 35px;
     z-index: 2;
+
     writing-mode: vertical-rl;
+
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 3px;
 }
 
 
-/* WORKS SECTION */
+/* 5. WORKS SECTION */
 
 .works {
+    width: 100%;
     padding: 110px 7%;
-    background: white !important;
-    color: black !important;
+
+    position: relative;
+    display: block;
+    clear: both;
+
+    background: #ffffff !important;
+    color: #000000 !important;
 }
 
 .section-heading {
-    margin-bottom: 55px;
+    width: 100%;
+    margin: 0 0 55px;
+    padding: 0;
+
+    position: relative;
+    display: block;
+
+    text-align: center;
+    overflow: visible;
 }
 
 .section-heading h2,
 .about-content h2 {
     font-family: var(--graffiti);
     font-size: clamp(40px, 6vw, 70px);
-    line-height: 1.1;
+    line-height: 1.2;
     letter-spacing: -2px;
-    color: black !important;
+    color: #000000 !important;
 }
 
 .section-heading h2 span,
@@ -223,32 +269,44 @@ img {
 }
 
 .section-description {
-    color: var(--muted);
-    font-size: 14px;
     margin-top: 15px;
+    font-size: 14px;
+    color: var(--muted);
 }
 
 
-/* GALLERY */
+/* 6. GALLERY GRID */
 
 .gallery {
+    width: 100%;
+
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
     gap: 25px;
+    align-items: start;
 }
 
 .artwork-card {
+    width: 100%;
+    min-width: 0;
+
     display: block;
+    position: relative;
+
     overflow: hidden;
     background: #f4f4f4;
-    position: relative;
 }
 
 .artwork-card img {
     width: 100%;
     height: 310px;
+
+    display: block;
+
     object-fit: contain;
     background: #f4f4f4;
+
     transition: transform 0.5s ease;
 }
 
@@ -257,17 +315,22 @@ img {
 }
 
 .artwork-info {
+    width: 100%;
+    min-height: 65px;
     padding: 17px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: white;
+
+    background: #ffffff;
     border-bottom: 1px solid var(--border);
 }
 
 .artwork-info h3 {
     font-family: var(--graffiti);
     font-size: 16px;
+    font-weight: normal;
 }
 
 .artwork-info span {
@@ -277,16 +340,21 @@ img {
 }
 
 
-/* ABOUT SECTION */
+/* 7. ABOUT SECTION */
 
 .about {
+    width: 100%;
     padding: 120px 10%;
+
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
     align-items: center;
     gap: 90px;
-    background: white !important;
-    color: black !important;
+
+    position: relative;
+
+    background: #ffffff !important;
+    color: #000000 !important;
 }
 
 .about-image {
@@ -301,15 +369,20 @@ img {
     object-fit: cover;
 }
 
+.about-content {
+    width: 100%;
+}
+
 .about-content h2 {
     margin-bottom: 30px;
 }
 
 .about-content p:not(.section-label) {
+    margin-bottom: 18px;
+
     font-size: 14px;
     line-height: 2;
     color: #555555;
-    margin-bottom: 18px;
 }
 
 .about-button {
@@ -317,31 +390,38 @@ img {
 }
 
 
-/* CONTACT SECTION */
+/* 8. CONTACT SECTION */
 
 .contact {
+    width: 100%;
     padding: 120px 10%;
+
     text-align: center;
-    background: white !important;
-    color: black !important;
+
+    background: #ffffff !important;
+    color: #000000 !important;
+
     border-top: 1px solid var(--border);
 }
 
 .contact h2 {
+    margin-bottom: 25px;
+
     font-family: var(--graffiti);
     font-size: clamp(45px, 7vw, 85px);
-    line-height: 1.08;
+    line-height: 1.15;
     letter-spacing: -3px;
-    color: black !important;
-    margin-bottom: 25px;
+
+    color: #000000 !important;
 }
 
 .contact-description {
     max-width: 430px;
     margin: 0 auto 30px;
-    color: #555555;
+
     font-size: 14px;
     line-height: 1.8;
+    color: #555555;
 }
 
 .social-links {
@@ -349,25 +429,31 @@ img {
 }
 
 .social-links a {
+    padding-bottom: 5px;
+
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
-    border-bottom: 1px solid black;
-    padding-bottom: 5px;
+
+    border-bottom: 1px solid #000000;
 }
 
 
-/* FOOTER */
+/* 9. FOOTER */
 
 footer {
+    width: 100%;
     min-height: 100px;
     padding: 30px 7%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 20px;
-    background: white !important;
-    color: black !important;
+
+    background: #ffffff !important;
+    color: #000000 !important;
+
     border-top: 1px solid var(--border);
 }
 
@@ -388,17 +474,20 @@ footer p,
 }
 
 
-/* LIGHTBOX */
+/* 10. LIGHTBOX */
 
 .lightbox {
     position: fixed;
     inset: 0;
-    z-index: 999;
-    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+
     display: none;
     align-items: center;
     justify-content: center;
+
     padding: 50px;
+
+    background: rgba(0, 0, 0, 0.95);
 }
 
 .lightbox:target {
@@ -408,6 +497,7 @@ footer p,
 .lightbox img {
     max-width: 90%;
     max-height: 85vh;
+
     object-fit: contain;
 }
 
@@ -415,19 +505,20 @@ footer p,
     position: absolute;
     top: 25px;
     right: 40px;
-    color: white;
-    font-size: 45px;
+
+    color: #ffffff;
     font-family: Arial, sans-serif;
+    font-size: 45px;
     line-height: 1;
 }
 
 
-/* TABLET */
+/* 11. TABLET RESPONSIVE */
 
 @media (max-width: 1000px) {
 
     .gallery {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .about {
@@ -445,12 +536,14 @@ footer p,
 }
 
 
-/* MOBILE */
+/* 12. MOBILE RESPONSIVE */
 
 @media (max-width: 650px) {
 
     .navbar {
+        min-height: auto;
         padding: 18px 5%;
+
         flex-direction: column;
         gap: 18px;
     }
@@ -492,8 +585,16 @@ footer p,
         padding: 75px 5%;
     }
 
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
     .gallery {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
 
@@ -502,6 +603,7 @@ footer p,
     }
 
     .artwork-info {
+        min-height: 55px;
         padding: 12px 9px;
     }
 
@@ -553,5 +655,31 @@ footer p,
     .close-lightbox {
         top: 15px;
         right: 20px;
+    }
+}
+
+
+/* 13. SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .artwork-card img {
+        height: 280px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact h2 {
+        font-size: 40px;
     }
 }
